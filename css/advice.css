@@ -1,0 +1,178 @@
+/* Delta Construct: the Advice section (27 November 2026). Loaded on advice.html and the article pages only,
+   after delta-updates.css, whose service-page parts (hero, check list, quote boxes, questions) it builds on. */
+
+/* Page title. */
+.advice-hero { padding: 150px 0 64px; }
+.advice-hero h1 { max-width: 860px; font-size: 32px; line-height: 1.3; letter-spacing: 4px; }
+.advice-hero .lead { margin: 14px 0 0; }
+.advice-crumb { list-style: none; margin: 0 0 16px; padding: 0; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #d0d0d0; }
+.advice-crumb li { display: inline; }
+.advice-crumb .sep { margin: 0 8px; opacity: .6; }
+.advice-crumb a { color: #FAB702; text-decoration: none; }
+.advice-crumb a:hover { text-decoration: underline; }
+.advice-meta { margin: 20px 0 0; font-size: 13px; letter-spacing: 1px; color: #d0d0d0; }
+.advice-index-hero { padding-bottom: 54px; }
+@media only screen and (max-width: 767px) {
+	.advice-hero { padding: 112px 0 44px; }
+	.advice-hero h1 { font-size: 23px; letter-spacing: 3px; }
+}
+
+/* The article's text. */
+.advice-page .advice-body p, .advice-page .advice-body li { font-size: 16px; line-height: 1.85; }
+.advice-page .advice-body .advice-lede { font-size: 18px; line-height: 1.8; color: #eceff3; }
+.advice-body h2 {
+	margin: 58px 0 20px;
+	font-family: "Dosis", Arial, Helvetica, sans-serif;
+	font-size: 24px;
+	font-weight: 300;
+	line-height: 1.3;
+	letter-spacing: 4px;
+	text-transform: uppercase;
+	color: #eceff3;
+}
+.advice-body a { color: #FAB702; text-decoration: underline; text-underline-offset: 3px; }
+.advice-body ul.check-list { margin: 0 0 8px; }
+.advice-body ul.check-list li { margin-bottom: 14px; }
+.advice-body ul.check-list li:before { top: 8px; }
+.advice-body figure { margin: 36px 0; }
+.advice-page .advice-body figcaption { line-height: 1.6; }
+.advice-body .de_testi { margin: 30px 0; }
+.advice-body .de_testi blockquote p { font-size: 15px; line-height: 1.75; font-weight: 400; }
+.advice-body .faq-item h3 { line-height: 1.5; }
+.advice-page .advice-body .faq-item p { font-size: 15px; }
+@media only screen and (max-width: 767px) {
+	.advice-body h2 { margin-top: 46px; font-size: 20px; letter-spacing: 3px; }
+	.advice-page .advice-body .advice-lede { font-size: 17px; }
+}
+
+/* The plan drawing. */
+.advice-diagram svg { display: block; width: 100%; max-width: 520px; height: auto; margin: 0 auto; }
+.advice-diagram figcaption { text-align: center; padding-top: 12px; }
+.dg-label { font: 500 15px "Dosis", Arial, Helvetica, sans-serif; letter-spacing: 2px; text-transform: uppercase; fill: #eceff3; }
+.dg-yellow { fill: #FAB702; }
+.dg-text { font: 400 13.5px "Roboto", Arial, Helvetica, sans-serif; fill: #d5d8dc; }
+.dg-small { font: 400 13px "Roboto", Arial, Helvetica, sans-serif; fill: #b9bcc1; }
+
+/* Two photos side by side. */
+.advice-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 0 0 24px; }
+.advice-body .advice-photos figure { margin: 0; }
+.advice-photos img { display: block; width: 100%; height: auto; }
+@media only screen and (max-width: 575px) { .advice-photos { grid-template-columns: 1fr; } }
+
+/* The checker. */
+.checker { margin: 58px 0 0; padding: 30px 30px 32px; background: #1e1f22; border: 1px solid rgba(255, 255, 255, .08); }
+.checker h2 { margin-top: 0; }
+.checker-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 20px; }
+.checker-grid label { display: block; margin: 0; font-size: 14px; line-height: 1.5; color: #eceff3; }
+.checker-grid label.wide { grid-column: 1 / -1; }
+.checker-grid .form-control { display: block; width: 100%; height: auto; margin: 6px 0 0; padding: 10px 12px; font-size: 16px; }
+.checker fieldset { margin: 24px 0; padding: 0; border: 0; }
+.checker legend { float: none; width: auto; margin: 0 0 12px; padding: 0; font-size: 14px; color: #eceff3; }
+.checker .tick { display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px; font-size: 15px; line-height: 1.55; cursor: pointer; }
+.checker .tick[hidden] { display: none; }
+.checker .tick input { flex: 0 0 18px; width: 18px; height: 18px; margin: 3px 0 0; accent-color: #FAB702; }
+.checker button.btn-call { border: 0; padding: 11px 34px; font-size: 15px; cursor: pointer; }
+.checker-result { margin: 24px 0 0; padding: 18px 22px; border-left: 4px solid #FAB702; background: rgba(255, 255, 255, .05); }
+.checker-result.yes { border-left-color: #56b381; }
+.checker-result.no { border-left-color: #e2725b; }
+.checker-result h3 { margin: 0; font-size: 17px; line-height: 1.5; letter-spacing: 2px; }
+.advice-page .advice-body .checker-result p, .advice-page .advice-body .checker-result li { margin: 8px 0 0; font-size: 15px; line-height: 1.7; }
+.checker-result ul { margin: 0; padding-left: 20px; }
+@media only screen and (max-width: 575px) {
+	.checker { padding: 22px 18px 24px; }
+	.checker-grid { grid-template-columns: 1fr; }
+}
+
+/* The attic checker (6 December 2026): groups shown only when they apply, and the dormer's volume as it is typed. */
+.checker [hidden] { display: none !important; }
+.checker-grid + .checker-group, .checker-group + .checker-grid { margin-top: 16px; }
+.advice-page .advice-body .checker-volume { margin: 12px 0 14px; font-size: 15px; color: #FAB702; }
+.advice-page .advice-body .checker-volume:empty { display: none; }
+
+/* The kitchen ideas article (6 December 2026): numbered ideas, one photo or two, the side drawing's key and the
+   layout plans, which become tabs when JavaScript runs. */
+.advice-body h3.idea { margin: 50px 0 16px; font-family: "Dosis", Arial, Helvetica, sans-serif; font-size: 20px; font-weight: 400; line-height: 1.35; letter-spacing: 3px; text-transform: uppercase; color: #eceff3; }
+.advice-body h3.idea .n { margin-right: 12px; color: #FAB702; }
+.advice-body p + .advice-photos { margin-top: 24px; }
+.advice-photos.single { grid-template-columns: 1fr; }
+.dg-mark circle { fill: #FAB702; }
+.dg-num { font: 700 12px "Roboto", Arial, Helvetica, sans-serif; fill: #111; }
+.advice-page .advice-body .dg-key { list-style: none; max-width: 520px; margin: 20px auto 0; padding: 0; }
+.advice-page .advice-body .dg-key li { display: flex; gap: 12px; align-items: flex-start; margin: 0 0 8px; font-size: 15px; line-height: 1.6; }
+.dg-key .num { flex: 0 0 22px; height: 22px; margin-top: 1px; border-radius: 50%; background: #FAB702; color: #111; font-size: 12px; font-weight: 700; line-height: 22px; text-align: center; }
+.plan-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 20px; }
+.plan-tabs[hidden], .plans .plan[hidden], .plans.js .plan-name { display: none; }
+.plan-tabs button { flex: 1 1 auto; padding: 10px 14px; border: 1px solid rgba(255, 255, 255, .22); border-radius: 3px; background: transparent; color: #eceff3; font-size: 14px; letter-spacing: 1px; cursor: pointer; }
+.plan-tabs button:hover { border-color: #FAB702; }
+.plan-tabs button[aria-selected="true"] { border-color: #FAB702; background: #FAB702; color: #111; font-weight: 600; }
+.advice-body .plans .plan { margin: 0 0 34px; }
+.advice-body .plan-name { margin: 34px 0 14px; font-size: 17px; letter-spacing: 2px; }
+.advice-page .advice-body .plan-note { max-width: 520px; margin: 14px auto 0; font-size: 15px; line-height: 1.7; }
+
+/* The vacant property grant article (6 December 2026): the house drawing's key, the limits table that gains a price column
+   and sums when JavaScript runs, the steps as a timeline, and plain two-column tables. */
+.house-diagram svg { max-width: 560px; }
+.advice-page .advice-body .dg-key b { font-weight: 600; color: #eceff3; }
+.grant-calc { margin: 46px 0 0; padding: 28px 28px 30px; background: #1e1f22; border: 1px solid rgba(255, 255, 255, .08); }
+.grant-calc h2 { margin-top: 0; }
+.grant-calc [hidden] { display: none !important; }
+.calc-kind { display: flex; flex-wrap: wrap; gap: 10px 22px; margin: 0 0 18px; padding: 0; border: 0; }
+.calc-kind legend { float: none; width: 100%; margin: 0 0 6px; padding: 0; font-size: 14px; color: #eceff3; }
+.calc-kind label { display: flex; gap: 10px; align-items: center; margin: 0; font-size: 15px; color: #d5d8dc; cursor: pointer; }
+.calc-kind input { width: 18px; height: 18px; margin: 0; accent-color: #FAB702; }
+.advice-body table.limits, .advice-body table.advice-table { width: 100%; margin: 0; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+.advice-body table.advice-table { margin: 22px 0 26px; }
+.advice-body table.limits { table-layout: fixed; }
+.advice-body .limits th, .advice-body .limits td, .advice-body .advice-table th, .advice-body .advice-table td { padding: 10px 12px 10px 0; border-bottom: 1px solid rgba(255, 255, 255, .1); text-align: left; vertical-align: middle; color: #d5d8dc; }
+.advice-body .advice-table td { vertical-align: top; overflow-wrap: anywhere; }
+.advice-body .limits thead th, .advice-body .advice-table thead th { padding-top: 0; font-size: 12px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #eceff3; }
+.advice-body .limits tr.grp th { padding: 20px 0 8px; font-size: 13px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #FAB702; }
+.advice-body .limits .lim { width: 140px; color: #eceff3; }
+.advice-body .limits .yours { display: none; width: 150px; padding-right: 0; }
+.grant-calc.on .limits .yours { display: table-cell; }
+.advice-body .limits tfoot th, .advice-body .limits tfoot td { padding-top: 16px; border-bottom: 0; font-weight: 600; color: #eceff3; }
+.limits .form-control { display: block; width: 100%; height: auto; margin: 0; padding: 8px 10px; font-size: 16px; text-align: right; }
+.calc-result { margin: 22px 0 0; padding: 18px 22px; border-left: 4px solid #FAB702; background: rgba(255, 255, 255, .05); }
+.calc-sums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.calc-sums span { display: block; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: #b9bcc1; }
+.calc-sums b { display: block; margin-top: 4px; font-size: 22px; font-weight: 600; color: #eceff3; }
+.calc-sums div:nth-child(2) b { color: #FAB702; }
+.calc-result ul { margin: 14px 0 0; padding-left: 20px; }
+.advice-page .advice-body .calc-result li { margin: 4px 0 0; font-size: 15px; line-height: 1.6; }
+.advice-body ol.steps { list-style: none; margin: 26px 0 10px; padding: 0; counter-reset: step; }
+.advice-body ol.steps li { position: relative; margin: 0; padding: 0 0 24px 54px; counter-increment: step; }
+.advice-body ol.steps li:before { content: counter(step); position: absolute; left: 0; top: 0; width: 34px; height: 34px; border-radius: 50%; background: #3a3d42; color: #eceff3; font-size: 15px; font-weight: 700; line-height: 34px; text-align: center; }
+.advice-body ol.steps li:after { content: ""; position: absolute; left: 16px; top: 40px; bottom: 6px; width: 2px; background: rgba(255, 255, 255, .14); }
+.advice-body ol.steps li:last-child:after { display: none; }
+.advice-body ol.steps li.pay:before { background: #e2725b; color: #111; }
+.advice-body ol.steps li.paid:before { background: #FAB702; color: #111; }
+.advice-body ol.steps h3 { margin: 5px 0 6px; font-size: 17px; line-height: 1.45; letter-spacing: 1px; color: #eceff3; }
+.advice-page .advice-body ol.steps p { margin: 0; font-size: 15px; line-height: 1.75; }
+.steps .money { display: inline-block; margin-top: 10px; padding: 3px 10px; border: 1px solid #e2725b; border-radius: 3px; color: #e2725b; font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; }
+.steps .paid .money { border-color: #FAB702; color: #FAB702; }
+@media only screen and (max-width: 575px) {
+	.grant-calc { padding: 22px 16px 24px; margin-left: -4px; margin-right: -4px; }
+	.advice-body .limits th, .advice-body .limits td { font-size: 14px; padding-right: 8px; }
+	.advice-body .limits .lim { width: 76px; }
+	.advice-body .limits .yours { width: 108px; padding-right: 0; }
+	.calc-sums { gap: 8px; }
+	.calc-sums span { font-size: 11px; letter-spacing: 1px; }
+	.calc-sums b { font-size: 18px; }
+	.advice-body .advice-table td, .advice-body .advice-table th { font-size: 14px; }
+}
+
+/* The list page. */
+.advice-card { margin-bottom: 56px; }
+.advice-card:last-child { margin-bottom: 0; }
+.advice-card img { display: block; width: 100%; height: auto; }
+.advice-card h2 { margin: 0 0 12px; font-family: "Dosis", Arial, Helvetica, sans-serif; font-size: 23px; font-weight: 300; line-height: 1.35; letter-spacing: 3px; text-transform: uppercase; }
+.advice-card h2 a { color: #eceff3; text-decoration: none; }
+.advice-card h2 a:hover { color: #FAB702; }
+.advice-page .advice-card p { margin: 0 0 12px; font-size: 16px; }
+.advice-card a.more { color: #FAB702; font-size: 12px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; text-decoration: none; }
+.advice-card a.more:hover { text-decoration: underline; }
+.advice-none { margin: 0; }
+@media only screen and (max-width: 767px) {
+	.advice-card .col-md-7 { margin-top: 18px; }
+	.advice-card h2 { font-size: 20px; }
+}
