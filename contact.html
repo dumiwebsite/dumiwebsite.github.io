@@ -105,7 +105,11 @@
      ]
     }
     </script>
+    <!-- analytics (R614) -->
     <script defer src="https://app.easyanalytics.co/s.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-74VF6G0MBY"></script>
+    <script>window.headcount=window.headcount||function(){(window.headcount.q=window.headcount.q||[]).push(arguments)};window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){dataLayer.push(arguments)};window.jumpTrack=function(n,p){p=p||{};headcount(n,p);gtag('event',n==='enquiry'?'generate_lead':n,p)};document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'',n=/^tel:/i.test(h)?'call':/^https?:\/\/(wa\.me|api\.whatsapp\.com|(www\.)?whatsapp\.com)\//i.test(h)?'whatsapp':/^mailto:/i.test(h)?'email':'';if(!n)return;var f='page',d=a.closest('[data-from]'),el=a;if(d)f=d.getAttribute('data-from');else if(a.closest('header'))f='header';else if(a.closest('form'))f='form';else{while(el&&el!==document.body){if(getComputedStyle(el).position==='fixed'){f='bar';break}el=el.parentElement}if(f==='page'&&a.closest('footer'))f='footer'}jumpTrack(n,{from:f})},true);gtag('js',new Date());gtag('config','G-74VF6G0MBY');document.addEventListener('submit',function(e){if(e.target&&e.target.id==='contact_form')jumpTrack('enquiry',{from:'form'})});</script>
+    <!-- /analytics -->
 </head>
 
 <body id="homepage">
